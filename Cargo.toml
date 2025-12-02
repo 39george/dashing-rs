@@ -1,0 +1,22 @@
+[package]
+name = "dashing"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+regex = "1"
+rusqlite = { version = "0.37", features = ["bundled"] }
+tokio = { version = "1", features = ["full"] }
+walkdir = "2"
+select = "0.6"
+quick-xml = "0.38"
+anyhow = "1.0"
+urlencoding = "2.1"
+
+# Deprecated
+kuchiki = "0.8"
+html5ever = "0.25.2"
